@@ -1,0 +1,48 @@
+{
+  "name": "rhdevelopment/arg-parser",
+  "description": "Small, easy-to-use CLI argument parsing helpers for PHP scripts and cron tools.",
+  "type": "library",
+  "keywords": [
+    "php",
+    "cli",
+    "arguments",
+    "args",
+    "rhDevelopment"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/hadley8899/arg-parser",
+  "support": {
+    "issues": "https://github.com/hadley8899/arg-parser/issues",
+    "source": "https://github.com/hadley8899/arg-parser"
+  },
+  "authors": [
+    {
+      "name": "Ryan",
+      "email": "ryan@rh-development.co.uk",
+      "homepage": "https://rh-development.co.uk"
+    }
+  ],
+  "require": {
+    "php": "^7.4 || ^8.0"
+  },
+  "require-dev": {
+    "roave/security-advisories": "dev-latest",
+    "phpunit/phpunit": "^9"
+  },
+  "autoload": {
+    "psr-4": {
+      "RHDevelopment\\ArgParser\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "RHDevelopment\\ArgParser\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/phpunit"
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
+

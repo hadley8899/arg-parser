@@ -1,0 +1,24 @@
+# Dependencies
+vendor/
+
+# IDEs and editors
+/.idea/
+/.vscode/
+*.sublime-workspace
+*.sublime-project
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment files
+.env
+.env.*
+
+# Git attributes and config
+.gitattributes
+
+# Ignore IDE run configs
+.idea/
